@@ -134,6 +134,9 @@ The following example shows how to use a pointer for your custom delegate;
 
 Why use delegates if all of the above examples are just executing methods via defined delegates? Delegates are very useful and designed for _representation of objects and for asynchronous callbacks_.
 
+Code Sample
+Click here to download the [source code](https://github.com/Mekwuye/Action-and-Func-Csharp)
+
 **Conclusion**
 
 It is recommended to use .net built-in generic delegates like Action and Func delegates for less code, code simplicity and code readability. 
